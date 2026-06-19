@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+#back, #middle, #front {
+    position: absolute;
+    left: 0;
+    width: 200%;
+}
+
+#back {
+    top: 0;
+    height: 100vh;
+    background: url("back.png") repeat-x;
+    background-size: auto 100%;
+}
+
+#middle {
+    top: 0;
+    height: 100vh;
+    background: url("middle.png") repeat-x;
+    background-size: auto 100%;
+}
+
+#front {
+    top: 0;
+    height: 100vh;
+    background: url("front.png") repeat-x;
+    background-size: auto 100%;
+}
